@@ -6,7 +6,9 @@ import './App.css';
 const App = () => {
   return (
     <Provider store={store}>
-      <Home />
+      <div className="bg-gray-100 min-h-screen">
+        <Home />
+      </div>
     </Provider>
   );
 }
