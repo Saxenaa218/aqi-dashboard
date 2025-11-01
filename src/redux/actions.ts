@@ -1,6 +1,7 @@
 import { store } from ".";
 import { TableItemTypes } from "../components/Table/types";
-import { SET_HISTORY_DATA } from "../utils";
+import { ThemeType } from "./types";
+import { SET_HISTORY_DATA, SET_THEME } from "../utils";
 
 export const setHistoryObject = (socketResp: TableItemTypes[]) => {
   const { historyObject } = store.getState();
@@ -23,5 +24,12 @@ export const setHistoryObject = (socketResp: TableItemTypes[]) => {
   store.dispatch({
     type: SET_HISTORY_DATA,
     payload: resultObject,
+  });
+};
+
+export const setTheme = (theme: ThemeType) => {
+  store.dispatch({
+    type: SET_THEME,
+    payload: theme,
   });
 };

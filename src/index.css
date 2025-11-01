@@ -1,3 +1,31 @@
+:root {
+  /* Light mode colors */
+  --bg-color: #dbf3fb;
+  --card-bg: #ffffff;
+  --text-color: #000000;
+  --text-secondary: #333333;
+  --border-color: #d3d3d3;
+  --table-header-bg: #d3d3d3;
+  --shadow: 0 1px 2px -2px #00000029, 0 3px 6px 0 #0000001f, 0 5px 12px 4px #00000017;
+  --chart-bg: #ffffff;
+  --chart-text: #333333;
+  --chart-grid: #e6e6e6;
+}
+
+[data-theme='dark'] {
+  /* Dark mode colors */
+  --bg-color: #1a1a2e;
+  --card-bg: #16213e;
+  --text-color: #eaeaea;
+  --text-secondary: #b8b8b8;
+  --border-color: #2d3748;
+  --table-header-bg: #0f3460;
+  --shadow: 0 1px 2px -2px rgba(0, 0, 0, 0.5), 0 3px 6px 0 rgba(0, 0, 0, 0.4), 0 5px 12px 4px rgba(0, 0, 0, 0.3);
+  --chart-bg: #16213e;
+  --chart-text: #eaeaea;
+  --chart-grid: #2d3748;
+}
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -5,6 +33,7 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 code {

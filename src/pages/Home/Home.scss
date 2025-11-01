@@ -1,7 +1,14 @@
 .home {
     padding: 20px 40px;
-    height: inherit;
-    background-color: #dbf3fb;
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    transition: background-color 0.3s ease;
+    
+    header {
+        color: var(--text-color);
+        transition: color 0.3s ease;
+    }
+    
     .body {
         display: flex;
         gap: 20px 20px;

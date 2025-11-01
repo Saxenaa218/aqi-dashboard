@@ -1,7 +1,8 @@
 .history-chart {
-    background-color: white;
-    box-shadow: 0 1px 2px -2px #00000029, 0 3px 6px 0 #0000001f, 0 5px 12px 4px #00000017;
-    border: 1px solid #d3d3d3;
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
     padding: 5px;
     border-radius: 5px;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
 }

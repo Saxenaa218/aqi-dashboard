@@ -1,24 +1,32 @@
 .table-row {
     td {
         padding: 10px;
-        border: 1px solid #d3d3d3;
+        border: 1px solid var(--border-color);
+        color: var(--text-color);
+        transition: border-color 0.3s ease, color 0.3s ease;
     }
     .green {
         background-color: #55a84f;
+        color: #ffffff;
     }
     .light-green {
         background-color: #a3c853;
+        color: #000000;
     }
     .yellow {
         background-color: #fded32;
+        color: #000000;
     }
     .orange {
         background-color: #f29c33;
+        color: #000000;
     }
     .red {
         background-color: #e94133;
+        color: #ffffff;
     }
     .dark-red {
         background-color: #b02f24;
+        color: #ffffff;
     }
 }
