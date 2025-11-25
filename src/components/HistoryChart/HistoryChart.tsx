@@ -48,21 +48,40 @@ const HistoryChart: React.FC = () => {
 
     const getOptions: GetOptionsTypes = () => ({
         chart: {
-            type: 'line'
+            type: 'line',
+            backgroundColor: 'transparent',
+            style: {
+                fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif'
+            }
         },
         title: {
-            text: 'Cities with AQI history'
+            text: 'Cities with AQI History',
+            style: {
+                color: '#1f2937',
+                fontSize: '20px',
+                fontWeight: '600'
+            }
         },
         xAxis: {
-            categories: categories
+            categories: categories,
+            gridLineWidth: 1,
+            gridLineColor: '#f3f4f6'
         },
         yAxis: {
             title: {
-                text: 'AQI (Air quality index)'
-            }
+                text: 'AQI (Air Quality Index)',
+                style: {
+                    color: '#4b5563'
+                }
+            },
+            gridLineColor: '#f3f4f6'
         },
         tooltip: {
-            borderColor: '#2c3e50'
+            borderColor: '#2c3e50',
+            backgroundColor: 'rgba(255, 255, 255, 0.95)',
+            style: {
+                color: '#1f2937'
+            }
         },
         plotOptions: {
             line: {
@@ -77,13 +96,17 @@ const HistoryChart: React.FC = () => {
             enabled: false
         }
     })
+    
     return (
         <section className="history-chart">
-            <HighchartsReact
-                highcharts={Highcharts}
-                options={getOptions()}
-                ref={chartComponentRef}
-            />
+            <h3 className="text-2xl font-semibold text-gray-800 mb-4">Historical AQI Trends</h3>
+            <div className="bg-white rounded-lg p-4">
+                <HighchartsReact
+                    highcharts={Highcharts}
+                    options={getOptions()}
+                    ref={chartComponentRef}
+                />
+            </div>
         </section>
     )
 }

@@ -4,6 +4,30 @@ This dashboard lets user to get idea about the air quality of indian metro citie
 ## Getting Started
 * [URL](https://saxenaa218.github.io/aqi-dashboard/)
 
+## Technologies Used
+* React with TypeScript
+* Redux for state management
+* **Tailwind CSS** for styling and responsive design
+* Highcharts for data visualization
+* WebSocket for real-time data updates
+
+## Tailwind CSS Integration
+This project now uses **Tailwind CSS** for styling, providing:
+- **Utility-first CSS framework** for rapid UI development
+- **Responsive design** with mobile-first approach
+- **Modern color palette** and consistent spacing
+- **Hover effects** and smooth transitions
+- **Clean, professional appearance** with shadows and rounded corners
+
+### Tailwind Features Implemented:
+- Container layouts with `container mx-auto`
+- Typography with `text-3xl font-bold text-gray-800`
+- Spacing with `px-4 py-8 mb-8 space-y-8`
+- Backgrounds and cards with `bg-white rounded-lg shadow-md`
+- Tables with proper styling and hover effects
+- Color-coded AQI values using Tailwind color classes
+- Responsive design with `md:flex md:max-w-2xl`
+
 ## Implementation Approach
 #### Sample State Object skeleton
 * HistoryObject (State structure responsible for table and chart data).
@@ -57,15 +81,27 @@ This dashboard lets user to get idea about the air quality of indian metro citie
   ```
 * Install dependencies
   ```
-    npm install
+    npm install --legacy-peer-deps
   ```
 * Run app
   ```
     npm start
   ```
 
+**Note**: This project uses `--legacy-peer-deps` and `--openssl-legacy-provider` flags for compatibility with older React Scripts and Node.js versions.
+
+## Styling with Tailwind CSS
+The project uses Tailwind CSS for all styling. Key classes used include:
+- **Layout**: `container`, `mx-auto`, `px-4`, `py-8`
+- **Typography**: `text-3xl`, `font-bold`, `text-gray-800`
+- **Spacing**: `mb-8`, `space-y-8`, `p-6`
+- **Background**: `bg-white`, `bg-gray-100`, `bg-gray-50`
+- **Effects**: `rounded-lg`, `shadow-md`, `hover:bg-gray-50`
+- **Colors**: `text-green-600`, `text-red-500`, `text-yellow-500`
+
 ## Authors
 [@saxenaa218](https://github.com/saxenaa218)
 
 ## Acknowledgments
 * [Highcharts](https://www.highcharts.com/)
+* [Tailwind CSS](https://tailwindcss.com/)
