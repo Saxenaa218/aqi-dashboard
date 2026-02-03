@@ -1,7 +1,3 @@
-# Tailwind CSS Integration Test
-
-## Creating a simple test component to verify Tailwind is working correctly
-
 import React from 'react';
 
 const TailwindTest: React.FC = () => {
